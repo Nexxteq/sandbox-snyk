@@ -1,0 +1,1 @@
+# Sandbox shop public files
