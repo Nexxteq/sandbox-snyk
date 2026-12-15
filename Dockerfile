@@ -1,5 +1,5 @@
 # PLANTED: end-of-life base image, and no USER line (runs as root).
-FROM node:18-alpine
+FROM node:20
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --omit=dev

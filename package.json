@@ -5,7 +5,7 @@
   "description": "INTENTIONALLY VULNERABLE test app. Do not deploy outside a sandbox.",
   "scripts": {
     "start": "node src/server.js",
-    "test": "node --test test/"
+    "test": "node --test test/*.test.js"
   },
   "dependencies": {
     "better-sqlite3": "^12.0.0",
